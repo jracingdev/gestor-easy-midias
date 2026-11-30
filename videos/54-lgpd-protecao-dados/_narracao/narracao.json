@@ -1,0 +1,58 @@
+[
+[
+"n01",
+"Um cliente pediu para ver ou apagar os dados dele. A sua loja de motopeças sabe o que fazer? No Gestor Easy, o módulo LGPD reúne num painel os pedidos dos clientes, os consentimentos, as atividades com dados pessoais e os incidentes."
+],
+[
+"n02",
+"Primeiro, o link do cliente. Copie e coloque na sua política de privacidade, no site ou no WhatsApp. Por ele, o cliente pede acesso, correção ou exclusão dos dados."
+],
+[
+"n03",
+"Do lado do cliente é simples: a Fernanda escolhe o que quer, informa o e-mail do cadastro e descreve o pedido. A resposta é sempre a mesma, para não revelar quem é ou não é cliente da loja."
+],
+[
+"n04",
+"Ela recebe um e-mail e confirma que foi ela mesma. Só então o pedido entra na fila da loja, com prazo de 15 dias para responder."
+],
+[
+"n05",
+"Em Pedidos dos titulares, cada pedido mostra quem pediu, o que pediu e quantos dias faltam. O selo verde indica que a identidade foi confirmada pelo e-mail do cadastro."
+],
+[
+"n06",
+"Pedido feito no balcão ou por telefone também entra. Você busca o cliente pelo nome, escolhe o pedido e o canal, e registra. O Bruno pediu para apagar os dados dele."
+],
+[
+"n07",
+"Para o pedido de acesso da Fernanda, um clique baixa os dados dela num arquivo: cadastro, faturas, consentimentos e pedidos, sem nenhuma senha. Depois você marca como concluído e anota a resposta."
+],
+[
+"n08",
+"No pedido de exclusão do Bruno, você digita ANONIMIZAR para confirmar. Nome, CPF, telefone e endereço saem do cadastro. As notas e faturas continuam guardadas pelo prazo fiscal."
+],
+[
+"n09",
+"Em Consentimentos ficam os aceites. Quando o cliente aprova o orçamento da OS pelo link, o aceite entra aqui sozinho, com data e IP. Aceite dado no balcão você registra. E se o cliente desistir, é só revogar."
+],
+[
+"n10",
+"Em Atividades de tratamento, você anota cada uso que a loja faz dos dados: para que serve, quais dados, com quem compartilha e por quanto tempo guarda. O relatório de impacto mostra a probabilidade, o risco e as recomendações."
+],
+[
+"n11",
+"Na Retenção, você define por quanto tempo cada dado fica guardado. Os consentimentos vencidos o sistema apaga sozinho, todo dia. Notas, faturas e ponto nunca são apagados por aqui."
+],
+[
+"n12",
+"Perdeu o celular do balcão com contatos de clientes? Registre o incidente. O sistema calcula o prazo de 3 dias úteis para comunicar a ANPD e os clientes. Você comunica e marca aqui."
+],
+[
+"n13",
+"E tudo fica na auditoria: cada consentimento, exportação, anonimização e pedido, com data, usuário e IP. Ninguém consegue alterar nem apagar."
+],
+[
+"n14",
+"O módulo organiza os registros que mostram como a sua loja cuida dos dados. O resto é o cuidado da equipe no dia a dia. Gestor Easy: erp.gestoreasy.com.br."
+]
+]
