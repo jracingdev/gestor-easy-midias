@@ -1,0 +1,90 @@
+[
+[
+"n01",
+"Vende pela sua loja virtual? Veja como o Gestor Easy recebe os pedidos da Tray, do WooCommerce e da Nuvemshop, e devolve o estoque para o site, tudo conferido pelo SKU."
+],
+[
+"n02",
+"As três ficam no menu Integrações. Começando pela Tray."
+],
+[
+"n03",
+"Na aba Configuração, informe a URL da API e as chaves do aplicativo autorizado no painel da Tray, e cole o código de autorização."
+],
+[
+"n04",
+"Ao lado, o que sincronizar: importar pedidos a cada trinta minutos, gerar fatura quando o pedido for pago, enviar a NF-e e o rastreio, e enviar o estoque. O preço só vai se você ligar."
+],
+[
+"n05",
+"Salve. A loja aparece autorizada. Na aba Produtos e estoque, clique em Importar catálogo."
+],
+[
+"n06",
+"Cada produto da Tray fica ligado ao do ERP com o mesmo SKU, que na Tray é o campo Referência. A capa de banco não tem cadastro no ERP, e o chaveiro está sem referência: os dois ficam de fora."
+],
+[
+"n07",
+"Enviar estoque e preços atualiza só os produtos ligados, com o saldo do ERP menos o estoque de segurança."
+],
+[
+"n08",
+"Agora, Importar pedidos. Pedido pago vira fatura no ERP, com o cliente cadastrado, o frete e a baixa do estoque. O pedido aguardando pagamento espera."
+],
+[
+"n09",
+"Na fatura, os itens pelo SKU e o total com o frete. Quando a NF-e for autorizada, a chave da nota, e o rastreio quando houver, voltam para a Tray."
+],
+[
+"n10",
+"Agora o WooCommerce. Em Configuração, informe a URL da loja e as duas chaves geradas no WordPress, em WooCommerce, Configurações, Avançado, REST API."
+],
+[
+"n11",
+"Testar conexão confirma a loja e a versão do WooCommerce. Ative a integração e salve."
+],
+[
+"n12",
+"Em Produtos, Mapear liga o produto do ERP à loja: cria o produto no WooCommerce, ou vincula a um que já existe."
+],
+[
+"n13",
+"Em Pedidos, Sincronizar Pedidos traz cada pedido com o status da loja, o cliente, os itens e o endereço de entrega."
+],
+[
+"n14",
+"Importar gera a venda no ERP, com cliente, itens, frete e baixa do estoque. Ver Venda abre a fatura."
+],
+[
+"n15",
+"Por fim, a Nuvemshop. A Redirect URL vai no aplicativo do painel Partners; informe o ID e o segredo e clique em Conectar com a Nuvemshop. Se já tem um token, é só colar com o Store ID."
+],
+[
+"n16",
+"Escolha o que sincronizar: pedidos, importação automática e envio do estoque. Salve e teste a conexão."
+],
+[
+"n17",
+"Sincronizar pedidos traz os pedidos da loja. Importar transforma cada um em pedido no ERP, com os itens conferidos pelo SKU, o cliente, o endereço e o frete."
+],
+[
+"n18",
+"Se um SKU não existe no ERP, o pedido não entra pela metade: fica com erro, dizendo qual SKU cadastrar."
+],
+[
+"n19",
+"Ver no ERP abre o pedido importado, já com o status de pago, pronto para gerar a fatura."
+],
+[
+"n20",
+"Em Catálogo e estoque, Importar catálogo liga cada variante pelo SKU, e Enviar estoque manda o saldo do ERP para a loja."
+],
+[
+"n21",
+"E a aba Atividade registra cada sincronização, importação e erro."
+],
+[
+"n22",
+"Tray, WooCommerce e Nuvemshop: as vendas do site no mesmo estoque do balcão. Gestor Easy. erp.gestoreasy.com.br."
+]
+]
