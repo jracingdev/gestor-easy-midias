@@ -1,0 +1,86 @@
+[
+[
+"n01",
+"Do pedido de preço até a fatura, sem peça errada no balcão. Veja o orçamento de venda do Gestor Ízi, com a separação pelo quiúr côde do píquin."
+],
+[
+"n02",
+"Em Orçamento ficam todos os orçamentos da loja. No topo, os contadores da separação: pendente, em separação, concluído e o que está bloqueando o faturamento."
+],
+[
+"n03",
+"Vamos criar um orçamento para a Oficina Moto Point. É só digitar parte do nome ou o cê ene pê jota e escolher o cliente."
+],
+[
+"n04",
+"Como essa oficina já comprou antes, o sistema oferece repetir os itens da última compra, com os preços da tabela de hoje."
+],
+[
+"n05",
+"Os itens entram com quantidade e preço, para você conferir e ajustar. Salvo, o orçamento ganha número e aparece na lista."
+],
+[
+"n06",
+"No orçamento, Enviar manda o documento por e-mail para o cliente. E este botão copia o link público, para mandar pelo WhatsApp."
+],
+[
+"n07",
+"No celular, o cliente abre o link e vê o orçamento completo: itens, valores, condições, e pode baixar o pê dê éfe."
+],
+[
+"n08",
+"Cliente aprovou? O vendedor marca o orçamento como aceito."
+],
+[
+"n09",
+"Agora começa a separação. Este botão gera o quiúr côde do píquin, uma sessão só para este orçamento. Repare: enquanto a separação não termina, a conversão em fatura fica travada."
+],
+[
+"n10",
+"O quiúr côde aparece na tela. No estoque, o separador aponta a câmera do celular para ele."
+],
+[
+"n11",
+"A câmera lê o código e abre a página de separação deste orçamento, direto no navegador. O separador entra com o usuário dele, e assim o sistema registra quem separou."
+],
+[
+"n12",
+"No topo, o cliente e o responsável, Marcos Lima, com a hora de início. Abaixo, cada peça com a quantidade pedida e o endereço no estoque: corredor, coluna e nível."
+],
+[
+"n13",
+"No corredor A, ele bipa o kit relação. A leitura soma uma unidade na linha certa, e o progresso sobe."
+],
+[
+"n14",
+"Pegou a peça errada? O cabo de embreagem não é deste orçamento, e a leitura é recusada na hora. Bipou de novo o kit? O sistema avisa que a linha já está completa."
+],
+[
+"n15",
+"A pastilha pede duas unidades: duas leituras, e a linha fecha."
+],
+[
+"n16",
+"Sem leitor à mão, ele digita a quantidade do óleo e toca em Marcar."
+],
+[
+"n17",
+"Tudo conferido, Finalizar Separação. Depois da confirmação, o estoque é baixado, as peças ficam reservadas para este orçamento, e a página do celular deixa de valer."
+],
+[
+"n18",
+"No escritório, o orçamento mostra quem gerou o código, quem separou e a linha do tempo, com a separação concluída. Na tabela, item a item, o que foi separado e confirmado."
+],
+[
+"n19",
+"A trava saiu. Agora é converter em fatura: ela nasce com as quantidades confirmadas na separação, sem baixar o estoque duas vezes."
+],
+[
+"n20",
+"Pronto: a fatura do orçamento, com a origem marcada, segue para o envio e o recebimento."
+],
+[
+"n21",
+"Orçamento, separação com quiúr côde e fatura, tudo no Gestor Ízi. erp ponto gestorízi ponto com ponto bê érre."
+]
+]
