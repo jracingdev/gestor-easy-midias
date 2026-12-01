@@ -1,0 +1,35 @@
+# Roteiro: Custo real e preço de venda (Gestor Easy)
+
+Vídeo narrado (pc e celular 1080x1080, vertical 1080x1920), cerca de 5min45, gravado nas telas reais do ERP com as 4 novidades desta leva (ST e frete da compra no custo, DAS segregado no Simples, custo fixo calculado pelas despesas, coluna Preço sugerido) e dados fictícios: loja "Rota Sul Motopeças" (Niterói/RJ, Simples Nacional, Anexo I), NF-e 4587 da Paulista Distribuidora (SP) e CT-e 1234 da Rápido Fluminense.
+
+Narração em voz neural (pt-BR-AntonioNeural +6%). Tela inteira o tempo todo; aproximação curta só em destaques pequenos.
+
+| # | Narração | Tela |
+|---|---|---|
+| 01 | Você vende o mês inteiro, o caixa gira, mas o lucro não aparece? Quase sempre o erro está em duas contas: o custo do produto e o preço de venda. Neste vídeo você aprende a fazer as duas do jeito certo, com um exemplo real, e vê onde o Gestor Easy faz cada parte. | Cadastro da bateria, aba Precificação |
+| 02 | Esta bateria de moto saiu por R$ 118,80 na nota do fornecedor. O lojista vende por R$ 190,08, com 60% de markup, e acha que ganha bem. Vamos descobrir quanto ela custou de verdade, e se essa venda dá lucro. | Preço de compra R$ 118,80, venda R$ 190,08, markup 60% |
+| 03 | O custo de aquisição começa na nota de compra: o valor do produto, menos o desconto, mais o frete, o seguro e as outras despesas que vierem na própria nota. Quando a nota entra, o sistema rateia tudo isso por item. Aqui são 20 baterias a R$ 120, com 1% de desconto. | NF-e 4587 (Paulista Distribuidora, SP): valores, tributos e itens rateados |
+| 04 | Agora os impostos. O ICMS destacado já está dentro do preço, e quem é do Simples não toma crédito dele. Mas esta nota veio de São Paulo sem a substituição tributária, e no Rio quem paga o ICMS-ST é a loja, numa guia. O sistema calcula a MVA ajustada, a base e o FCP: são R$ 702,61 só nas baterias. | Quadro ICMS-ST a recolher na entrada: MVA ajustada, base, FCP; baterias R$ 702,61 |
+| 05 | Esse imposto é custo da mercadoria, e muita gente esquece. No quadro Custos extras desta compra, um clique em Levar o ST ao custo dos itens, e cada produto recebe a sua parte, conforme o cálculo. A mesma tela aceita a guia de DIFAL ou de antecipação e outras despesas da compra. | Custos extras desta compra: "Levar o ST ao custo dos itens" e o lançamento com o rateio por item |
+| 06 | O frete foi pago à parte, num CT-e. O sistema achou o conhecimento de transporte que leva esta nota e sugere o valor. Rateado pelo valor de cada item, a prévia mostra a parte de cada produto. Confirme: cada bateria recebe mais R$ 6,55 de frete. No regime normal, o ICMS do CT-e vira crédito e sai da conta. | Sugestão do CT-e 1234 (Rápido Fluminense), prévia do rateio e lançamento: + R$ 6,55 por bateria |
+| 07 | No cadastro, a aba Precificação mostra a conta montada: preço de compra com o frete, mais os impostos da entrada, e os campos de embalagem, custo operacional e outras despesas, quando houver. Com 1% de perdas e quebras, o custo real é R$ 162,09. São R$ 43 a mais do que o lojista imaginava. | Precificação: preço de compra com frete, impostos da entrada, custo real R$ 162,09 |
+| 08 | Agora o que sai de cada venda. Em Produtos, Custo real, informe o regime tributário. No Simples, o anexo e a receita bruta dos últimos 12 meses calculam a alíquota efetiva do DAS. E o sistema segrega a receita: produto com ICMS pago por substituição e com PIS e COFINS monofásico não paga essas fatias no DAS. | Produtos > Custo real: regime Simples, Anexo I, RBT12 (DAS segregado) |
+| 09 | Depois, as taxas da maquininha para cada forma de pagamento: Pix, débito e crédito de 1 a 10 vezes, com a tarifa fixa, a antecipação e o prazo de recebimento. Sem antecipação, o prazo vira custo financeiro, pelos juros ao mês que você informar. | Taxas por forma de pagamento (Pix, débito, crédito 1x a 10x, prazo e antecipação) |
+| 10 | O custo fixo também precisa estar no preço. Clique em Calcular pelas despesas: o sistema soma o que a loja pagou nos últimos 3 meses, por categoria, e divide pelo faturamento. Compra de mercadoria, DAS, comissões e taxas de cartão ficam de fora, porque já entram em outro lugar. Resultado: 17,25% de cada venda pagam a estrutura. Defina a margem de lucro desejada e salve. | Calcular pelas despesas: categorias dos últimos 3 meses, 17,25%; margem alvo 10%; salvar |
+| 11 | De volta ao produto: a tabela mostra cada forma de pagamento, com as despesas sobre a venda, o lucro líquido, a margem e o preço mínimo. A R$ 190,08, a bateria dá prejuízo em todas. O lojista achava que ganhava 60% e perdia dinheiro a cada venda. | Tabela do custo real por forma de pagamento a R$ 190,08: prejuízo em todas |
+| 12 | O erro clássico é somar a margem em cima do custo. Custo mais 40% dá R$ 226,93, e parece bom. Mas as despesas levam 23,7% do preço: à vista, sobram menos de 5% de lucro, e no parcelado vira prejuízo. O jeito certo é o divisor: preço igual ao custo dividido por 1 menos a soma das despesas e da margem desejada. | Venda a R$ 226,93 (custo + 40%): margem à vista abaixo de 5%, parcelado no prejuízo |
+| 13 | Com o divisor, o preço sugerido à vista é R$ 244,47, e a margem líquida fica nos 10% que você escolheu. Repare no parcelado: cada parcela a mais aumenta a taxa e o prazo, e em 10 vezes o preço sugerido passa de R$ 334. Por isso vale ter preço à vista e preço a prazo, ou limitar as parcelas. | Venda a R$ 244,48: margem de 10% à vista; crédito 10x com sugerido de R$ 334,48 |
+| 14 | E para ninguém vender no prejuízo sem querer, ligue o bloqueio: o PDV e a fatura não deixam vender abaixo do preço mínimo. Só quem tem a permissão de vender abaixo do mínimo consegue liberar. | Bloquear venda abaixo do preço mínimo |
+| 15 | Cada venda grava o custo e as despesas daquele momento. No DRE gerencial, escolha o período e veja a receita, o custo real, as despesas variáveis e o lucro líquido de verdade. É aqui que você descobre para onde foi o lucro. | DRE gerencial do mês anterior |
+| 16 | E com a reforma tributária, a conta muda de ano para ano. No Lucro Presumido e no Real, basta trocar o ano de referência: o sistema refaz o preço com o ICMS da transição, a CBS, o IBS e o Imposto Seletivo de cada ano. | Ano de referência da reforma tributária |
+| 17 | Custo de aquisição completo, despesas da venda no lugar certo e preço pelo divisor. Assim você sabe quanto ganha em cada venda. Gestor Easy, o sistema de gestão feito para motopeças: erp.gestoreasy.com.br. | Resumo do custo real no cadastro do produto e encerramento |
+
+## A conta do exemplo
+
+- Compra na nota: R$ 120,00 − 1% de desconto = R$ 118,80
+- ICMS-ST pago em guia (MVA ajustada, 20% + FCP 2%): + R$ 35,13 por bateria
+- Frete do CT-e rateado pelo valor: + R$ 6,55 por bateria
+- Preço de custo: R$ 160,48; com 1% de perdas e quebras, custo real R$ 162,09
+- Despesas sobre a venda à vista: DAS segregado (8,73% → 4,45%), custo fixo 17,25%, comissão 2%… total 23,7%
+- Preço mínimo à vista R$ 212,43; sugerido (margem 10%) R$ 244,47; crédito 10x sugerido R$ 334,48
+- Fórmula: preço = custo ÷ (1 − despesas% − margem%)
