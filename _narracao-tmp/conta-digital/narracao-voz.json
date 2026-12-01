@@ -44,7 +44,31 @@
 "Em Cadastro da conta, você acompanha a análise do Assás e a situação de cada documento."
 ],
 [
+"o1",
+"Tem conta em outro banco? No Gestor Contador, em Conciliação bancária, você importa o extrato que o próprio banco gera, em ó éfe xís ou cê ésse vê. Aqui, o extrato de novembro do Itaú."
+],
+[
+"o2",
+"Sete movimentos importados. Nada é baixado sozinho: as contas a pagar e a receber continuam como estão até alguém conferir."
+],
+[
+"o3",
+"Se o mesmo extrato for importado de novo, o sistema reconhece os movimentos e não duplica nada."
+],
+[
+"o4",
+"Para conferir o mês, clique em Conciliar, informe o período e os saldos do extrato e inicie a conciliação."
+],
+[
+"o5",
+"O sistema compara valor, data e descrição de cada movimento com os lançamentos da contabilidade e sugere o par, com o grau de confiança. Você, ou o seu contador, confirma o que está certo."
+],
+[
+"o6",
+"Confirmado, o movimento fica conciliado. A tarifa do banco, que não tem lançamento, continua pendente para ser lançada."
+],
+[
 "n12",
-"A Conta Digital é liberada empresa por empresa, depois da análise do Assás. Fale com a gente para ativar. Gestor Ízi: erp ponto gestorízi ponto com ponto bê érre."
+"A Conta Digital é liberada empresa por empresa, depois da análise do Assás, e a importação de extrato funciona com qualquer banco. Fale com a gente para ativar. Gestor Ízi: erp ponto gestorízi ponto com ponto bê érre."
 ]
 ]
