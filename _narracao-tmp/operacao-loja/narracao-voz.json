@@ -1,0 +1,70 @@
+[
+[
+"o01",
+"Tem um trabalho na loja que o cliente não vê, mas que segura o seu lucro: a peça encomendada, a venda que ainda não tirou do estoque, quem mexeu no produto e o boleto que chega para pagar. No Gestor Ízi, isso fica em Compras, Operação da loja."
+],
+[
+"o02",
+"Começando pela encomenda. A Oficina do Beto comprou dois kits de relação e quatro pastilhas de freio que você não tem na prateleira. Escolha a venda, escolha o fornecedor e clique em Gerar encomenda."
+],
+[
+"o03",
+"O pedido de compra nasce com os produtos da venda e com o custo de compra de cada um, nunca com o preço de venda. E fica ligado à venda, então todo mundo sabe para quem é a peça."
+],
+[
+"o04",
+"Agora clique em Enviar ao fornecedor. A encomenda passa para aguardando o fornecedor."
+],
+[
+"o05",
+"A mercadoria chegou, mas só uma parte: os dois kits e duas pastilhas. Informe o que chegou em cada item e clique em Receber o que chegou."
+],
+[
+"o06",
+"Entra no estoque só o que chegou. A barra mostra quanto já foi recebido, e as duas pastilhas que faltam continuam em aberto, esperando a próxima nota."
+],
+[
+"o07",
+"Para receber em partes, a entrada de estoque das compras precisa estar no recebimento. Se não estiver, o aviso aparece aqui, com o atalho para as configurações de compras."
+],
+[
+"o08",
+"Agora as vendas. A venda em rascunho ainda não tirou nada do estoque: ela só baixa quando é enviada. Filtre Estoque não baixado e veja quais vendas ficaram paradas, antes que o saldo da prateleira engane alguém."
+],
+[
+"o09",
+"Em Abrir, você vai direto na venda para terminar o que ficou pela metade. E em Estoque já baixado, confere as que já saíram."
+],
+[
+"o10",
+"Quem mexeu no produto? Toda criação, alteração e exclusão fica registrada com a pessoa, o dia e a hora, e o valor de antes e de depois. Aqui, o Carlos baixou o preço da pastilha de quarenta e quatro e noventa para trinta e nove e noventa."
+],
+[
+"o11",
+"A baixa de estoque das vendas não entra nesta lista. Ela fica no livro de estoque, então aqui aparece só o que alguém mudou no cadastro."
+],
+[
+"o12",
+"Cliente cadastrado duas vezes divide o histórico e o crédito. O cadastro novo já recusa cê pê éfe ou cê ene pê jota repetido, e o de fornecedor também. Aqui aparecem os que ficaram duplicados antes disso, para você juntar num cadastro só."
+],
+[
+"o13",
+"Por último, os boletos dê dê á, aqueles que chegam para a loja pagar. Em cima, o total em aberto, quantos vencem em até sete dias e quantos foram barrados."
+],
+[
+"o14",
+"Chegou cobrança de uma empresa que você não conhece? Bloqueie o cê ene pê jota do emissor, com o motivo."
+],
+[
+"o15",
+"Veja: ao anotar um boleto desse cê ene pê jota, ele já entra como barrado e não fica liberado para pagamento."
+],
+[
+"o16",
+"E com o teto de aviso: um boleto acima do valor que você definiu entra como Conferir, para alguém olhar antes de pagar."
+],
+[
+"o17",
+"Encomenda, estoque, cadastro e boletos sob controle, num lugar só. Gestor Ízi: erp ponto gestorízi ponto com ponto bê érre."
+]
+]
