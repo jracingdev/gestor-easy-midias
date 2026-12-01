@@ -1,0 +1,58 @@
+[
+[
+"n01",
+"No Mercado Livre, o que você vende é o anúncio. No Gestor Ízi, o que você controla é o produto: estoque, custo, ene cê ême e tributação. Se o anúncio não aponta para o produto certo, o estoque enviado, a baixa do pedido e a nota fiscal saem errados."
+],
+[
+"n02",
+"Na página de produtos do Mercado Livre, clique em Conciliar anúncios. A mesma tela também fica em Integrações, Marketplaces."
+],
+[
+"n03",
+"Cada canal tem a sua aba: a Xópi usa a mesma tela, do mesmo jeito. Aqui é o Mercado Livre. O filtro começa em A conciliar, com sete anúncios. Dá para ver os já vinculados ou buscar por título, código ou ésse cá ú."
+],
+[
+"n04",
+"Este anúncio de pastilha está sem produto do é érre pê. O sistema compara o ésse cá ú e o código de barras e sugere até cinco produtos, cada um com uma nota e o motivo. Código de barras igual vale cem por cento, e a sugestão já vem marcada."
+],
+[
+"n05",
+"Clique em Confirmar vínculo. O aviso lembra que o estoque enviado ao Mercado Livre passa a sair deste produto. Com Gravar o ésse cá ú do é érre pê no anúncio marcado, o ésse cá ú do cadastro também vai para o anúncio."
+],
+[
+"n06",
+"Este outro está ligado a um cadastro provisório, criado na importação de um pedido, mas o ésse cá ú é igual ao do produto certo. O óleo também. Marque os dois e use Confirmar selecionados."
+],
+[
+"n07",
+"Aqui o ésse cá ú bate, mas o anúncio é um kit com duas unidades e o produto é unitário. A nota cai para sessenta e aparece o aviso para conferir antes de ligar."
+],
+[
+"n08",
+"Quando só o nome se parece, a nota sobe conforme as palavras em comum. A tela também avisa quando o produto está sem ene cê ême no cadastro. Confirme se for o produto certo."
+],
+[
+"n09",
+"Nenhuma sugestão serviu? Busque o produto no próprio anúncio, pelo nome, ésse cá ú, código de barras ou número do cadastro, escolha e confirme."
+],
+[
+"n10",
+"Anúncio com variações mostra cada opção abaixo do título. Quando o ésse cá ú da opção é igual ao da variação da grade, aparece ésse cá ú exato. Conciliar por ésse cá ú exato liga todas de uma vez, cada tamanho na sua variação."
+],
+[
+"n11",
+"Em Já vinculados, cada anúncio mostra o envio do ésse cá ú: na fila, e logo depois, gravado no anúncio. Só o ésse cá ú muda: preço, estoque, título e fotos continuam iguais."
+],
+[
+"n12",
+"Ligou errado? Desfazer último vínculo volta o produto anterior e restaura o ésse cá ú antigo no anúncio. Tudo fica registrado."
+],
+[
+"n13",
+"Daqui para frente, quando o ésse cá ú ou o código de barras é exatamente o de um único produto, a sincronização e a importação de pedidos ligam o anúncio sozinhas. Variação, kit e nome parecido ficam sempre para você confirmar."
+],
+[
+"n14",
+"Conciliação de anúncios no Gestor Ízi: estoque certo, baixa certa e nota com os dados fiscais do seu cadastro. erp ponto gestorízi ponto com ponto bê érre"
+]
+]
