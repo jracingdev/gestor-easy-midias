@@ -9,6 +9,10 @@ No Gestor Easy, a Conciliação de anúncios resolve:
 ✅ anúncio com variações: cada tamanho ligado à variação da grade com um clique
 ✅ grava o SKU do ERP no anúncio (só o SKU: preço, estoque e fotos ficam iguais)
 ✅ desfaz o vínculo e restaura o SKU antigo, com tudo registrado
+✅ SKU igual ao do ERP = mesmo produto: o anúncio é ligado sozinho na sincronização e na importação do pedido
+✅ kit com peças de SKUs diferentes: o anúncio recebe quantos kits dá para montar (vale a peça que acaba primeiro)
+✅ pedido de kit vira uma linha por peça na fatura, com baixa peça por peça
+✅ vendeu uma peça? os anúncios dela e dos kits que a usam são atualizados sozinhos
 
 Mercado Livre e Shopee na mesma tela.
 
