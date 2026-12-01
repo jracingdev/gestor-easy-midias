@@ -1,0 +1,38 @@
+[
+ [
+  "k01",
+  "O melhor caminho para esse anúncio é um produto do tipo Kit no é érre pê. Como ele já existe, aparece em Nome parecido: Kit 2 pastilhas, com noventa e um por cento. Marque e confirme: cada venda baixa duas pastilhas."
+ ],
+ [
+  "k02",
+  "E quando o anúncio é um kit de peças com ésse cá ús diferentes? Em Produtos e Serviços, o tipo Kits e Combos não tem estoque próprio. O kit revisão leva óleo, filtro e vela, cada um com o seu saldo: óleo dez, filtro seis, vela três."
+ ],
+ [
+  "k03",
+  "Na aba Composição do Kit ficam as peças e quantas vão em cada kit. O sistema calcula quantos kits dá para montar, e vale a peça que acaba primeiro: com três velas, são três kits, mesmo com dez óleos."
+ ],
+ [
+  "k04",
+  "É esse número que vai para o anúncio. No Mercado Livre, o kit está com dez. Clique em Atualizar estoque: o anúncio passa para três. Se a conta tiver estoque de segurança, ou houver pedido ainda não faturado, isso também é descontado."
+ ],
+ [
+  "k05",
+  "Chegou um pedido com dois kits revisão e um retrovisor. O retrovisor ainda não tinha vínculo, mas o ésse cá ú é igual ao do cadastro. Ao importar, o anúncio é ligado sozinho ao produto do é érre pê."
+ ],
+ [
+  "k06",
+  "Na fatura, o kit vira uma linha por peça: dois óleos, dois filtros e duas velas. O valor do kit é dividido na proporção do preço de cada peça no é érre pê, sem mudar o total da venda, e o estoque baixa peça por peça."
+ ],
+ [
+  "k07",
+  "Depois da venda: óleo oito, filtro quatro, vela uma. Como a vela acaba primeiro, o kit cai para um. O Mercado Livre recebe sozinho o kit com um e o óleo com oito: cada movimento de uma peça atualiza o anúncio dela e o dos kits que a usam."
+ ],
+ [
+  "k08",
+  "O ésse cá ú do anúncio também pode montar o kit, no formato peça mais peça. Se alguma peça não existe, ou o ésse cá ú aponta para mais de um produto, o pedido entra na fatura sem baixar peça errada, e o caso vai para Pendências de composição."
+ ],
+ [
+  "n14",
+  "Conciliação de anúncios no Gestor Ízi: anúncio ligado ao produto certo, kit com baixa peça por peça e nota com os dados fiscais do seu cadastro. erp ponto gestorízi ponto com ponto bê érre"
+ ]
+]
