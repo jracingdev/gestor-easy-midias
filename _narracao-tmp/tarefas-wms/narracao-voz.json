@@ -1,0 +1,50 @@
+[
+[
+"n01",
+"Prateleira de venda vazia enquanto a caixa está parada no fundo do estoque? E lote vencido esquecido no lugar de venda? No Gestor Ízi, o armazém cria sozinho as tarefas para resolver isso. E de manhã, ainda te dá bom dia com a agenda do dia."
+],
+[
+"n02",
+"Tudo começa no painel do dáblio ême ésse, em Mínimo e máximo do píquin. Picking é o endereço de onde a peça sai para a venda. Escolha o endereço e o produto, informe o mínimo e o máximo, e salve."
+],
+[
+"n03",
+"A tabela mostra quanto tem agora em cada endereço de píquin. Barra vermelha: ficou abaixo do mínimo e vai gerar ressuprimento."
+],
+[
+"n04",
+"Na Fila de tarefas, o sistema confere tudo sozinho, de hora em hora. Se não quiser esperar, clique em Gerar tarefas automáticas agora. Os quadros contam as tarefas de cada tipo."
+],
+[
+"n05",
+"No ressuprimento, o sistema escolhe na reserva o lote que vence primeiro e calcula quanto falta para completar o máximo. Se o píquin zerou, a prioridade sobe para urgente."
+],
+[
+"n06",
+"Já o lote vencido que ainda está num endereço de venda vira uma tarefa de retirada para a área de avaria, que fica bloqueada para venda."
+],
+[
+"n07",
+"O supervisor escolhe quem vai fazer. A tarefa sai de Sem dono e vai para o quadro do operador."
+],
+[
+"n08",
+"Feito o serviço, conclua. Confirme a quantidade levada: o estoque sai da reserva e entra no píquin junto com o lote, e a movimentação fica registrada."
+],
+[
+"n09",
+"Na planta do armazém, o cartão Tarefas na planta lista o que está aberto. E na vista em 3D, as setas mostram de onde sai e para onde vai cada peça."
+],
+[
+"n10",
+"Agora, o Bom dia. Em Integrações, Telegram, ligue a agenda de hoje e escolha a hora. Se quiser, ela vai também para o WhatsApp do dono."
+],
+[
+"n11",
+"Na hora marcada, ela chega no grupo da equipe: contas a receber e a pagar de hoje, pedidos do Mercado Livre e da Xópi para despachar, ordens de serviço prometidas, estoque no mínimo e as tarefas do armazém. E a qualquer hora, o comando barra hoje mostra a agenda atualizada."
+],
+[
+"n12",
+"Gestor Ízi: o armazém se organiza sozinho, e o seu dia começa com tudo na mão. Acesse erp ponto gestorízi ponto com ponto bê érre."
+]
+]
