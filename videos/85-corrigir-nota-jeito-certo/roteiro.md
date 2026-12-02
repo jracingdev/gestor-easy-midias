@@ -1,0 +1,26 @@
+# Roteiro: Corrigir nota do jeito certo (4min37)
+
+Vídeo narrado sobre os três caminhos para corrigir uma nota sem cair na multa de cancelamento da reforma (LC 227/2026): carta de correção, cancelamento dentro do prazo e inutilização de número pulado. Gravado no sistema com dados fictícios (loja Rota Sul Motopeças, Niterói/RJ).
+Público: lojas de peças que emitem NF-e e NFC-e. Complementa os vídeos de notas fiscais, devolução e notas de crédito e débito, sem repetir.
+
+| Cena | Tela | Narração |
+|---|---|---|
+| 01 | Abertura: lista de notas | Emitiu uma nota com erro? Antes de sair cancelando, pare. A Lei Complementar 227, de 2026, criou multa para quem cancela nota do jeito errado. Neste vídeo, você vai ver os três caminhos certos no Gestor Easy: carta de correção, cancelamento dentro do prazo e inutilização de número. |
+| 02 | Listar Notas: as duas perguntas | Tudo começa em Fiscal 2026, Listar Notas. Para escolher o caminho, faça duas perguntas: a mercadoria já saiu? E o erro mexe em valor, imposto, destinatário ou data? |
+| 03 | NF-e 2231: abrir a carta de correção | Esta nota para a Oficina Pistão Forte saiu com o número do endereço errado e sem a quantidade de volumes. O valor está certo e o cliente é o mesmo: é caso de carta de correção. Abra a nota e clique em Carta de Correção. |
+| 04 | Carta de correção: prazo, pode e não pode | O sistema mostra o prazo: a SEFAZ aceita a carta até trinta dias depois da autorização. Do lado verde, o que pode corrigir. Do lado vermelho, o que não pode: valores e tudo que muda o imposto, troca de cliente, data de emissão ou de saída, e parcelas da venda a prazo. |
+| 05 | Cada carta substitui a anterior | Atenção: cada nova carta substitui a anterior. Esta nota já tem uma carta que corrigiu o endereço, então a segunda repete o endereço e acrescenta os volumes. |
+| 06 | Transmitir a carta e baixar o PDF | A carta fica pendente na lista de eventos. Clique em Transmitir, e a SEFAZ registra a correção. São até vinte cartas por nota, e a carta autorizada tem o PDF para mandar ao cliente. |
+| 07 | NF-e 2235: cancelar dentro do prazo | Agora, outro caso. Esta nota foi emitida há pouco com o produto errado, e a mercadoria ainda não saiu da loja. Aí, sim, cancele. Na NF-e, o prazo é de vinte e quatro horas da autorização, e o sistema mostra quanto falta. |
+| 08 | Caminhos alternativos e multa | Antes de confirmar, o sistema lembra os caminhos que evitam o cancelamento e mostra a estimativa da multa. Cancelar depois do prazo: trinta e três por cento do tributo de referência. Cancelar depois que a mercadoria saiu: sessenta e seis por cento, mesmo dentro das vinte e quatro horas. |
+| 09 | Tributo de referência em 2026 | Em 2026, o tributo de referência é seis por cento de CBS mais doze por cento de IBS sobre o valor da nota, mesmo se a operação for isenta ou com alíquota reduzida. Nesta nota de mil oitocentos e cinquenta reais, a multa seria de cento e nove reais e oitenta e nove centavos, ou de duzentos e dezenove reais e setenta e oito centavos. |
+| 10 | Estimativa e regularização em 60 dias | É uma estimativa, não uma cobrança: a multa só existe se houver autuação. E, para fatos de 2026, quem for autuado tem sessenta dias para regularizar, e aí a penalidade é extinta. Esse alívio vale só para este ano. |
+| 11 | Confirmar o cancelamento | Para cancelar, marque que a mercadoria não saiu, escreva a justificativa com pelo menos quinze caracteres e confirme. |
+| 12 | NF-e 2234: fora do prazo | E se passou do prazo? Nesta nota de três dias atrás, o botão de cancelar fica travado. O sistema explica e aponta o caminho: nota de devolução, se a mercadoria voltou; complementar, se faltou valor; ajuste; ou nota de crédito e de débito. |
+| 13 | NFC-e: 30 minutos e sem CC-e | Na NFC-e, a nota do balcão, o prazo é de trinta minutos, e não existe carta de correção. Passou disso, o acerto é com NF-e de devolução. |
+| 14 | Inutilização: números pulados | O terceiro caminho é a inutilização. Ela serve para número que pulou e nunca virou nota autorizada, como uma nota descartada ou rejeitada que não vai ser reenviada. Em Fiscal 2026, Inutilização de Numeração, o sistema agora lista os números pulados de cada série. |
+| 15 | Prazo até o dia 10 | Cada buraco mostra o prazo: até o dia dez do mês seguinte ao da quebra da sequência. Este já venceu; este ainda está no prazo. Clique em Inutilizar, e o formulário vem preenchido. |
+| 16 | Formulário preenchido e Processar imediatamente | Confira os números, ajuste a justificativa e salve. Marcando Processar imediatamente, o pedido vai direto para a SEFAZ. E número de nota autorizada nunca se inutiliza: o sistema barra. |
+| 17 | Resumo | Resumindo: erro que não mexe em valor, imposto, cliente ou data, carta de correção em até trinta dias. Mercadoria parada e dentro do prazo, cancele. Número pulado, inutilize até o dia dez. O resto se acerta com devolução, complementar ou nota de crédito e de débito. Gestor Easy: erp.gestoreasy.com.br. |
+
+Base legal conferida: CC-e até 720 horas da autorização e até 20 por nota (Ajuste SINIEF 07/05 e MOC); cancelamento da NF-e em 24 horas e da NFC-e em até 30 minutos; inutilização até o dia 10 do mês seguinte; multa por cancelamento extemporâneo (33%) e após a saída (66%) do tributo de referência, com regularização em 60 dias para fatos de 2026 (LC 227/2026).
