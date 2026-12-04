@@ -1,11 +1,12 @@
 # Você sabe mesmo calcular o preço de venda?
 
-Short vertical 1080x1920, 1min43, narrado (edge-tts pt-BR-AntonioNeural +6%). Animação com os números do exemplo + telas reais de Produtos › Custo real (do vídeo 70). Dados fictícios.
+Short vertical 1080x1920, 2min51, narrado (edge-tts pt-BR-AntonioNeural +20%). Animação com os números do exemplo + telas reais da nota de entrada e de Produtos › Custo real (do vídeo 70). Dados fictícios.
 
-Conta do exemplo: custo R$ 100, despesas 25% (imposto 6%, maquininha 4%, comissão 3%, custo fixo 12%), margem desejada 20%.
-- Markup 20%: R$ 120 → lucro 20/120 = 16,7% antes das despesas; com despesas: 120 − 100 − 30 = −R$ 10.
-- Margem 20% sem despesas: 100 ÷ 0,80 = R$ 125.
-- Divisor: 100 ÷ (1 − 0,25 − 0,20) = R$ 181,82 → despesas R$ 45,45, lucro R$ 36,36 (20%).
+Conta do exemplo:
+- Custo real: produto 100 + ICMS-ST em guia 9 + frete do CT-e 4 + embalagem 2 = 115; perdas 3% = 3,45; custo real R$ 118,45.
+- Despesas da venda: DAS 7% + maquininha 4% + comissão 3% + estrutura 16% = 30%.
+- Venda a R$ 120: 120 − 118,45 − 36,00 = −R$ 34,45.
+- Divisor com margem de 20%: 118,45 ÷ (1 − 0,30 − 0,20) = R$ 236,90 → despesas R$ 71,07, lucro R$ 47,38 (20%).
 
 ## 1. Abertura (teste rápido)
 Você sabe mesmo calcular o preço de venda? Bora fazer um teste rápido.
@@ -16,21 +17,39 @@ O kit relação custou R$ 100. Você quer ganhar 20%. Quanto você cobra? R$ 120
 ## 3. Markup ≠ margem
 Se você falou R$ 120, calma, quase todo mundo erra aqui. 20% em cima do custo é markup, não é margem. Margem é sobre o preço de venda.
 
-## 4. As despesas da venda (25%)
-E ainda falta a parte pesada: as despesas. De cada venda saem o imposto, a taxa da maquininha, a comissão do vendedor e o pedaço do aluguel, da luz e da folha. Digamos que isso dê 25%.
+## 4. O custo começa na nota de compra
+Mas espera: esses R$ 100 nem são o custo de verdade. O custo real começa na nota de compra: o produto, menos o desconto, mais o frete, o seguro e o IPI, quando ele não vira crédito.
 
-## 5. A venda de R$ 120 dá prejuízo
-Aí a venda de R$ 120 deixa R$ 10 de prejuízo. Você vendeu, sorriu, e ainda pagou para o cliente levar o kit.
+## 5. Compra de outro estado: ICMS-ST/antecipação em guia
+Comprou de outro estado sem a substituição tributária? O ICMS-ST ou a antecipação sai numa guia, e é custo do produto. Se a ST já veio na nota, ela já está no preço. E no Simples, o ICMS destacado não vira crédito.
 
-## 6. O jeito certo: divisor (R$ 181,82)
-O jeito certo é o divisor: o custo dividido por 1, menos as despesas, menos a margem que você quer. R$ 100 dividido por 0,55 dá R$ 181,82. Agora sim, sobram os seus 20%.
+## 6. Custo real do kit: R$ 118,45
+Some ainda o frete do CT-e pago à parte, a embalagem e as perdas e quebras. No exemplo, o kit de R$ 100 custa, na real, R$ 118,45.
 
-## 7. No Gestor Easy: Produtos › Custo real
-No Gestor Easy essa conta é automática. Em Custo real, você informa o regime, as taxas de cada forma de pagamento, as comissões e o marketplace, e o sistema calcula o custo fixo pelas despesas da loja.
+## 7. O imposto certo da venda (Simples, Presumido/Real, CBS/IBS, DIFAL)
+Agora, o que sai de cada venda. Primeiro, o imposto certo do seu regime. No Simples, a alíquota efetiva do DAS, sem pagar de novo a parte do produto com ST ou monofásico. No Presumido e no Real, ICMS, PIS e COFINS, e a partir de 2027, a CBS e o IBS da reforma, ano a ano. Vendeu para consumidor de outro estado? Entra o DIFAL.
 
-## 8. Lucro, preço mínimo, sugerido e bloqueio no PDV
+## 8. Maquininha, parcelado, comissão e marketplace
+Depois, a taxa da maquininha em cada forma de pagamento, o custo de receber parcelado, a comissão do vendedor e, no marketplace, a comissão e o frete do canal.
+
+## 9. A estrutura da loja (contador, folha, pró-labore...)
+E tem a estrutura da loja: aluguel, luz, internet, sistema, contador, salários e encargos da folha, pró-labore. Tudo isso dividido pelo faturamento vira um percentual que cada venda precisa pagar.
+
+## 10. A venda de R$ 120 dá R$ 34,45 de prejuízo
+No exemplo, as despesas somam 30% do preço. Vendendo a R$ 120, sobram R$ 34,45 de prejuízo. Você vendeu, sorriu, e ainda pagou para o cliente levar o kit.
+
+## 11. O jeito certo: divisor (R$ 236,90)
+O jeito certo é o divisor: o custo real dividido por 1, menos as despesas, menos a margem que você quer. R$ 118,45 dividido por 0,50 dá R$ 236,90. Agora sim, sobram os seus 20%.
+
+## 12. No Gestor Easy: nota de entrada
+No Gestor Easy tudo isso entra na conta. Na nota de entrada, o sistema calcula o ICMS-ST a recolher e leva a guia e o frete do CT-e ao custo de cada produto.
+
+## 13. Produtos › Custo real
+Em Custo real, você informa o regime, e o sistema calcula o imposto da venda do ano, as taxas de cada forma de pagamento, as comissões, o marketplace e o custo fixo pelas despesas reais da loja.
+
+## 14. Lucro, preço mínimo, sugerido e bloqueio no PDV
 Cada produto mostra o lucro, o preço mínimo e o preço sugerido no Pix, no débito e no crédito parcelado. E o PDV pode bloquear venda abaixo do mínimo.
 
-## 9. Fechamento
-Preço certo não é chute, é conta. Gestor Easy: erp.gestoreasy.com.br.
+## 15. Fechamento
+Preço certo não é chute, é conta. Senão, você paga para vender. Gestor Easy: erp.gestoreasy.com.br.
 
