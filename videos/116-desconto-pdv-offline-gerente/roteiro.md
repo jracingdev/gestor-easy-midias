@@ -1,61 +1,57 @@
-# Vendedor temporário de dezembro: desconto sob controle no PDV offline
+# Vendedor temporário de dezembro: desconto acima do teto só com a senha do gerente, até no PDV offline
 
-Vídeo narrado (mídias 116 / trilha 112), 2min48, pc e celular 1080x1080 e vertical 1080x1920. Loja fictícia Rota Sul Motopeças; operador temporário Lucas (teto 5% no PDV), operadora Marina (teto 10%), gerente Paula (permissão "Ultrapassar o teto de desconto do usuário"). Gravado no ERP real (dados fictícios) e na tela real do PDV offline com a ponte simulada.
+Vídeo narrado (mídias 116 / trilha 112), 2min35, pc e celular 1080x1080 e vertical 1080x1920. Loja fictícia Rota Sul Motopeças; operador temporário Lucas (teto 10% no PDV), operadora Marina (teto 10%), gerente Paula (permissão "Ultrapassar o teto de desconto do usuário", PIN de autorização). Gravado no ERP real (dados fictícios), no PDV web real e na tela real do PDV offline 0.1.42 com a ponte simulada.
 
 ## 1. Desconto no PDV offline
 
-Dezembro, loja cheia e vendedor temporário no caixa. E se a internet cair bem na hora do movimento? Quem segura o desconto? No Gestor Easy, o controle continua, até no PDV offline.
+Dezembro, loja cheia e vendedor temporário no caixa. E se a internet cair bem na hora do movimento? No Gestor Easy, o desconto continua sob controle, até no PDV offline.
 
 ## 2. O teto de cada usuário
 
-Primeiro, o teto. Em Usuários, no cadastro do Lucas, o temporário, o limite de desconto no PDV é de cinco por cento. Quem pode passar do teto, como a gerente, recebe na função a permissão Ultrapassar o teto de desconto do usuário.
+Primeiro, o teto. No cadastro do Lucas, o temporário, o limite de desconto no PDV é de dez por cento. Quem pode passar do teto, como a gerente Paula, tem na função a permissão Ultrapassar o teto de desconto do usuário.
 
-## 3. Internet caiu: venda segue
+## 3. Dentro do teto: passa
 
-Agora a internet caiu. O Lucas segue vendendo no PDV offline: um kit relação e dois óleos, com quinze por cento de desconto no total. O PDV offline não trava a venda. O cliente paga, leva a peça, e a venda fica na fila.
+A internet caiu, e o Lucas segue vendendo no PDV offline. Um kit relação e um óleo, com cinco por cento de desconto: dentro do teto, a venda passa direto.
 
-## 4. A fila sobe sozinha
+## 4. Acima do teto: trava
 
-Quando a internet volta, a fila sobe sozinha para o sistema. E lá cada venda é conferida contra o teto de quem vendeu.
+Agora o cliente pede quinze por cento. O campo já avisa: acima do teto, precisa da senha do supervisor. E ao finalizar, o caixa trava.
 
-## 5. Descontos pendentes
+## 5. Quem autoriza
 
-Passou do teto? A venda entra normalmente, com estoque, financeiro e nota, e cai em PDV, Descontos pendentes. Hoje são quatro.
+Abre a autorização: o Lucas pode dar até dez por cento, e esta venda está com quinze. Escolhe quem autoriza. PIN errado não passa. E sem gerente por perto, é só voltar e diminuir o desconto.
 
-## 6. O que a gerente vê
+## 6. PIN da gerente, sem internet
 
-Em cada linha: o número da venda, quanto foi pago e quanto saiu de desconto em reais, quem vendeu, o caixa e o motivo. Aqui, quinze por cento no total, com teto de cinco.
+A Paula digita o PIN dela. A senha é conferida no próprio caixa, sem internet, e a venda é finalizada com o nome de quem autorizou.
 
-## 7. Preço abaixo da tabela
+## 7. A fila sobe assinada
 
-Nesta outra, o Lucas baixou o preço do pneu de duzentos e oitenta e nove e noventa para duzentos e quarenta. Desconto no preço também conta: dezessete por cento, acima do teto.
+Quando a internet volta, a fila sobe sozinha. A venda vai assinada, e o sistema confere a autorização: senha inventada, ou copiada de outra venda, não passa.
 
-## 8. Vendida x recebida
+## 8. Já chega aprovada
 
-A tela mostra quando a venda foi feita no caixa e quando chegou ao sistema. As duas vendas do dia dois só subiram às sete da noite, quando a internet voltou.
+Em PDV, Descontos, aba Aprovados, a venda já chega aprovada, com o selo no caixa, o PIN e o nome da Paula. Ninguém precisa revisar depois.
 
-## 9. Aprovar
+## 9. O que fica registrado
 
-A Marina passou só um pouco: doze por cento numa bateria, com teto de dez. A gerente aprova com um clique, e a venda vai para Aprovados, com o nome de quem aprovou.
+Na linha: quanto foi pago, o desconto em reais, quem vendeu, o caixa e a hora da venda. Aqui, a Paula liberou com a senha da conta, em vez do PIN.
 
-## 10. Reprovar
+## 10. Caixas na versão antiga
 
-Já o pneu, ela reprova. Na aba Reprovados fica quem decidiu e quando.
+E a aba Pendentes? Fica só para caixas que ainda estão na versão antiga do PDV offline, como este Caixa 01. Atualize todos os caixas para a versão nova antes do movimento.
 
-## 11. Não desfaz a venda
+## 11. No PDV online também
 
-Atenção: aprovar ou reprovar não desfaz a venda. O cliente já levou a peça. A reprovação é o registro para conversar com o vendedor. Se precisar, a devolução segue pelo PDV, como sempre.
+No PDV online é igual. O Lucas dá quinze por cento e vai finalizar: o sistema trava e pede o PIN ou a senha do supervisor. A Paula autoriza ali mesmo, a venda fecha, e quem autorizou fica registrado na auditoria.
 
-## 12. O limite deste controle
+## 12. Também no celular
 
-E o limite deste controle: o PDV offline ainda não pede a senha do gerente na hora do desconto. Por isso a revisão é depois da venda. No PDV online, o teto já barra o desconto na hora.
+A gerente acompanha tudo também pelo celular. Desconto sob controle, com ou sem internet. Gestor Easy. Acesse erp.gestoreasy.com.br.
 
-## 13. Também no celular
+## Observações
 
-A gerente também decide pelo celular, venda por venda. Desconto sob controle, mesmo sem internet. Gestor Easy. Acesse erp.gestoreasy.com.br.
-
-## O que o vídeo não promete
-
-- A revisão do gerente acontece DEPOIS da venda; aprovar ou reprovar não desfaz a venda (a devolução segue pelo PDV).
-- O PDV offline ainda não pede a senha do gerente na hora do desconto (isso exige um instalador novo do PDV offline).
-- No PDV online, o teto barra o desconto na hora (vídeo 106).
+- O bloqueio no PDV offline chega às lojas com o instalador 0.1.42. Caixas na versão antiga continuam mandando a venda para Pendentes, como antes.
+- No PDV offline o operador não altera o preço da peça; o teto vale para o desconto no total da venda. Preço abaixo da tabela vindo de outra origem continua indo para Pendentes.
+- Pronúncia na voz: PDV = "pê dê vê", Gestor Easy = "Gestor Ízi", PIN = "pín", site = "erp ponto gestorízi ponto com ponto bê érre".
