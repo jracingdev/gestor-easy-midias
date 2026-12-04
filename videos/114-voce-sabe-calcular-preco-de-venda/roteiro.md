@@ -1,6 +1,6 @@
 # Você sabe mesmo calcular o preço de venda?
 
-Short vertical 1080x1920, 2min51, narrado (edge-tts pt-BR-AntonioNeural +20%). Animação com os números do exemplo + telas reais da nota de entrada e de Produtos › Custo real (do vídeo 70). Dados fictícios.
+Short vertical 1080x1920, 2min55, narrado (edge-tts pt-BR-AntonioNeural +20%). Animação com os números do exemplo + telas reais da nota de entrada e de Produtos › Custo real (do vídeo 70). Dados fictícios.
 
 Conta do exemplo:
 - Custo real: produto 100 + ICMS-ST em guia 9 + frete do CT-e 4 + embalagem 2 = 115; perdas 3% = 3,45; custo real R$ 118,45.
@@ -14,8 +14,8 @@ Você sabe mesmo calcular o preço de venda? Bora fazer um teste rápido.
 ## 2. O quiz: R$ 120 ou R$ 125?
 O kit relação custou R$ 100. Você quer ganhar 20%. Quanto você cobra? R$ 120, ou R$ 125?
 
-## 3. Markup ≠ margem
-Se você falou R$ 120, calma, quase todo mundo erra aqui. 20% em cima do custo é markup, não é margem. Margem é sobre o preço de venda.
+## 3. Pegadinha: as duas estão erradas
+Pegadinha: as duas estão erradas. R$ 120 é markup, 20% em cima do custo, não é margem. R$ 125 até dá 20% sobre o preço, mas só se a venda não tivesse nenhuma despesa. E tem várias.
 
 ## 4. O custo começa na nota de compra
 Mas espera: esses R$ 100 nem são o custo de verdade. O custo real começa na nota de compra: o produto, menos o desconto, mais o frete, o seguro e o IPI, quando ele não vira crédito.
