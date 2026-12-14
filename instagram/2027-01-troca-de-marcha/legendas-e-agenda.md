@@ -4,24 +4,26 @@ Pilares: reforma tributária (5), migração de sistema (3) e atrair lojas novas
 
 Horários por post (fuso de Brasília): TikTok 10h · LinkedIn 11h · Story IG+FB 12h · YouTube 16h · Reel IG+FB 18h.
 
+Versão 2 (14/12/2026): cada post tem um vídeo narrado de 35 a 50s com cenas reais de oficina de moto, estoque de peças, motoboy e concessionária (imagens: Pexels, banco de imagens; as pessoas não são clientes). Layouts das artes em rodízio: foto cheia, balão de fala, grafite com tela do sistema e capa clara.
+
 | # | Dia | Pilar | Tema | YouTube |
 |---|---|---|---|---|
-| 01 | Ter 05/01 | Reforma | 2027 chegou: PIS e Cofins saíram da sua nota. | vídeo narrado completo (95-virada-2027-nota) |
-| 02 | Qui 07/01 | Migração | Trocar de sistema dá medo? Seus dados vêm junto. | vídeo narrado completo (27-produtos-importacoes) |
-| 03 | Sáb 09/01 | Sua Loja | "A pastilha da Bros 160"? Ache pela moto, não pelo código. | vídeo narrado completo (25-catalogo-aplicacao) |
-| 04 | Ter 12/01 | Reforma | Seu preço de 2027 já conta com a CBS? | Short do teaser (14s) |
-| 05 | Qui 14/01 | Migração | Migrar sem digitar 8 mil produtos de novo. | Short do teaser (14s) |
-| 06 | Sáb 16/01 | Sua Loja | Balcão, oficina, Mercado Livre e Shopee no mesmo estoque. | Short do teaser (14s) |
-| 07 | Ter 19/01 | Reforma | Fornecedor do Simples ou do regime normal? Em 2027 a conta muda. | vídeo narrado completo (102-de-quem-comprar-2027) |
-| 08 | Qui 21/01 | Migração | Suas notas de compra já estão na SEFAZ. É só puxar. | Short do teaser (14s) |
-| 09 | Sáb 23/01 | Sua Loja | Primeiro dia no Gestor Easy: a loja pronta em 5 passos. | vídeo narrado completo (32-primeiros-passos) |
-| 10 | Ter 26/01 | Reforma | Simples puro ou híbrido? Simule com as suas notas. | Short do teaser (14s) |
-| 11 | Qui 28/01 | Reforma | Vai vender para outro estado? Veja o imposto antes. | vídeo narrado completo (103-consulta-previa-imposto) |
-| 12 | Sáb 30/01 | Sua Loja | Indicou uma loja, ganhou desconto na mensalidade. | vídeo narrado completo (68-indique-e-ganhe) |
+| 01 | Ter 05/01 | Reforma | 2027 chegou: PIS e Cofins saíram da sua nota. | Short narrado (o mesmo vídeo do Reel) |
+| 02 | Qui 07/01 | Migração | Trocar de sistema dá medo? Seus dados vêm junto. | Short narrado (o mesmo vídeo do Reel) |
+| 03 | Sáb 09/01 | Sua Loja | "A pastilha da Bros 160"? Ache pela moto, não pelo código. | Short narrado (o mesmo vídeo do Reel) |
+| 04 | Ter 12/01 | Reforma | Seu preço de 2027 já conta com a CBS? | Short narrado (o mesmo vídeo do Reel) |
+| 05 | Qui 14/01 | Migração | Migrar sem digitar 8 mil produtos de novo. | Short narrado (o mesmo vídeo do Reel) |
+| 06 | Sáb 16/01 | Sua Loja | Balcão, oficina, Mercado Livre e Shopee no mesmo estoque. | Short narrado (o mesmo vídeo do Reel) |
+| 07 | Ter 19/01 | Reforma | Fornecedor do Simples ou do regime normal? Em 2027 a conta muda. | Short narrado (o mesmo vídeo do Reel) |
+| 08 | Qui 21/01 | Migração | Suas notas de compra já estão na SEFAZ. É só puxar. | Short narrado (o mesmo vídeo do Reel) |
+| 09 | Sáb 23/01 | Sua Loja | Primeiro dia no Gestor Easy: a loja pronta em 5 passos. | Short narrado (o mesmo vídeo do Reel) |
+| 10 | Ter 26/01 | Reforma | Simples puro ou híbrido? Simule com as suas notas. | Short narrado (o mesmo vídeo do Reel) |
+| 11 | Qui 28/01 | Reforma | Vai vender para outro estado? Veja o imposto antes. | Short narrado (o mesmo vídeo do Reel) |
+| 12 | Sáb 30/01 | Sua Loja | Indicou uma loja, ganhou desconto na mensalidade. | Short narrado (o mesmo vídeo do Reel) |
 
 ## 01 · Ter 05/01 · 2027 chegou: PIS e Cofins saíram da sua nota.
 
-Arte: `feed-1080x1080/01-2027-chegou-na-nota.png`, `stories-1080x1920/01-2027-chegou-na-nota.png`, vídeo `videos/01-2027-chegou-na-nota-short.mp4` + YouTube `videos/95-virada-2027-nota/vertical.mp4` (repo de mídias)
+Arte: `feed-1080x1080/01-2027-chegou-na-nota.png`, `stories-1080x1920/01-2027-chegou-na-nota.png`, vídeo narrado `videos/01-2027-chegou-na-nota-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -63,7 +65,7 @@ A reforma chegou no balcão. Sua nota está pronta?
 
 Peça uma demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
-#gestoreasy #motopecas #lojademotopecas
+#Shorts #gestoreasy #motopecas
 
 **TikTok (10h)** · título: 2027 chegou na sua nota fiscal
 
@@ -85,7 +87,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 02 · Qui 07/01 · Trocar de sistema dá medo? Seus dados vêm junto.
 
-Arte: `feed-1080x1080/02-trocar-de-sistema-sem-medo.png`, `stories-1080x1920/02-trocar-de-sistema-sem-medo.png`, vídeo `videos/02-trocar-de-sistema-sem-medo-short.mp4` + YouTube `videos/27-produtos-importacoes/vertical.mp4` (repo de mídias)
+Arte: `feed-1080x1080/02-trocar-de-sistema-sem-medo.png`, `stories-1080x1920/02-trocar-de-sistema-sem-medo.png`, vídeo narrado `videos/02-trocar-de-sistema-sem-medo-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -133,7 +135,7 @@ Janeiro é o melhor mês para trocar de marcha.
 
 Peça uma demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
-#gestoreasy #motopecas #lojademotopecas
+#Shorts #gestoreasy #motopecas
 
 **TikTok (10h)** · título: Trocar de sistema sem perder os dados
 
@@ -155,7 +157,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 03 · Sáb 09/01 · "A pastilha da Bros 160"? Ache pela moto, não pelo código.
 
-Arte: `feed-1080x1080/03-ache-pela-moto.png`, `stories-1080x1920/03-ache-pela-moto.png`, vídeo `videos/03-ache-pela-moto-short.mp4` + YouTube `videos/25-catalogo-aplicacao/vertical.mp4` (repo de mídias)
+Arte: `feed-1080x1080/03-ache-pela-moto.png`, `stories-1080x1920/03-ache-pela-moto.png`, vídeo narrado `videos/03-ache-pela-moto-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -201,7 +203,7 @@ Sistema genérico não sabe o que é uma Bros. O Gestor Easy sabe.
 
 Peça uma demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
-#gestoreasy #motopecas #lojademotopecas
+#Shorts #gestoreasy #motopecas
 
 **TikTok (10h)** · título: Ache a peça pela moto, não pelo código
 
@@ -223,7 +225,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 04 · Ter 12/01 · Seu preço de 2027 já conta com a CBS?
 
-Arte: `feed-1080x1080/04-preco-2027-com-cbs.png`, `stories-1080x1920/04-preco-2027-com-cbs.png`, vídeo `videos/04-preco-2027-com-cbs-short.mp4`
+Arte: `feed-1080x1080/04-preco-2027-com-cbs.png`, `stories-1080x1920/04-preco-2027-com-cbs.png`, vídeo narrado `videos/04-preco-2027-com-cbs-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -291,7 +293,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 05 · Qui 14/01 · Migrar sem digitar 8 mil produtos de novo.
 
-Arte: `feed-1080x1080/05-cadastro-sem-digitar.png`, `stories-1080x1920/05-cadastro-sem-digitar.png`, vídeo `videos/05-cadastro-sem-digitar-short.mp4`
+Arte: `feed-1080x1080/05-cadastro-sem-digitar.png`, `stories-1080x1920/05-cadastro-sem-digitar.png`, vídeo narrado `videos/05-cadastro-sem-digitar-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -355,7 +357,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 06 · Sáb 16/01 · Balcão, oficina, Mercado Livre e Shopee no mesmo estoque.
 
-Arte: `feed-1080x1080/06-tudo-no-mesmo-estoque.png`, `stories-1080x1920/06-tudo-no-mesmo-estoque.png`, vídeo `videos/06-tudo-no-mesmo-estoque-short.mp4`
+Arte: `feed-1080x1080/06-tudo-no-mesmo-estoque.png`, `stories-1080x1920/06-tudo-no-mesmo-estoque.png`, vídeo narrado `videos/06-tudo-no-mesmo-estoque-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -423,7 +425,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 07 · Ter 19/01 · Fornecedor do Simples ou do regime normal? Em 2027 a conta muda.
 
-Arte: `feed-1080x1080/07-de-quem-comprar-2027.png`, `stories-1080x1920/07-de-quem-comprar-2027.png`, vídeo `videos/07-de-quem-comprar-2027-short.mp4` + YouTube `videos/102-de-quem-comprar-2027/vertical.mp4` (repo de mídias)
+Arte: `feed-1080x1080/07-de-quem-comprar-2027.png`, `stories-1080x1920/07-de-quem-comprar-2027.png`, vídeo narrado `videos/07-de-quem-comprar-2027-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -467,7 +469,7 @@ Comprar bem agora também é conta de imposto.
 
 Peça uma demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
-#gestoreasy #motopecas #lojademotopecas
+#Shorts #gestoreasy #motopecas
 
 **TikTok (10h)** · título: De quem comprar em 2027
 
@@ -489,7 +491,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 08 · Qui 21/01 · Suas notas de compra já estão na SEFAZ. É só puxar.
 
-Arte: `feed-1080x1080/08-notas-de-compra-sefaz.png`, `stories-1080x1920/08-notas-de-compra-sefaz.png`, vídeo `videos/08-notas-de-compra-sefaz-short.mp4`
+Arte: `feed-1080x1080/08-notas-de-compra-sefaz.png`, `stories-1080x1920/08-notas-de-compra-sefaz.png`, vídeo narrado `videos/08-notas-de-compra-sefaz-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -557,7 +559,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 09 · Sáb 23/01 · Primeiro dia no Gestor Easy: a loja pronta em 5 passos.
 
-Arte: `feed-1080x1080/09-primeiro-dia.png`, `stories-1080x1920/09-primeiro-dia.png`, vídeo `videos/09-primeiro-dia-short.mp4` + YouTube `videos/32-primeiros-passos/vertical.mp4` (repo de mídias)
+Arte: `feed-1080x1080/09-primeiro-dia.png`, `stories-1080x1920/09-primeiro-dia.png`, vídeo narrado `videos/09-primeiro-dia-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -599,7 +601,7 @@ Comece o ano no sistema certo.
 
 Peça uma demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
-#gestoreasy #motopecas #lojademotopecas
+#Shorts #gestoreasy #motopecas
 
 **TikTok (10h)** · título: Primeiro dia no Gestor Easy
 
@@ -621,7 +623,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 10 · Ter 26/01 · Simples puro ou híbrido? Simule com as suas notas.
 
-Arte: `feed-1080x1080/10-simples-ou-hibrido.png`, `stories-1080x1920/10-simples-ou-hibrido.png`, vídeo `videos/10-simples-ou-hibrido-short.mp4`
+Arte: `feed-1080x1080/10-simples-ou-hibrido.png`, `stories-1080x1920/10-simples-ou-hibrido.png`, vídeo narrado `videos/10-simples-ou-hibrido-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -689,7 +691,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 11 · Qui 28/01 · Vai vender para outro estado? Veja o imposto antes.
 
-Arte: `feed-1080x1080/11-consulta-previa-imposto.png`, `stories-1080x1920/11-consulta-previa-imposto.png`, vídeo `videos/11-consulta-previa-imposto-short.mp4` + YouTube `videos/103-consulta-previa-imposto/vertical.mp4` (repo de mídias)
+Arte: `feed-1080x1080/11-consulta-previa-imposto.png`, `stories-1080x1920/11-consulta-previa-imposto.png`, vídeo narrado `videos/11-consulta-previa-imposto-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -731,7 +733,7 @@ Imposto conhecido antes é prejuízo evitado depois.
 
 Peça uma demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
-#gestoreasy #motopecas #lojademotopecas
+#Shorts #gestoreasy #motopecas
 
 **TikTok (10h)** · título: Veja o imposto antes de vender
 
@@ -753,7 +755,7 @@ Demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
 ## 12 · Sáb 30/01 · Indicou uma loja, ganhou desconto na mensalidade.
 
-Arte: `feed-1080x1080/12-indique-e-ganhe.png`, `stories-1080x1920/12-indique-e-ganhe.png`, vídeo `videos/12-indique-e-ganhe-short.mp4` + YouTube `videos/68-indique-e-ganhe/vertical.mp4` (repo de mídias)
+Arte: `feed-1080x1080/12-indique-e-ganhe.png`, `stories-1080x1920/12-indique-e-ganhe.png`, vídeo narrado `videos/12-indique-e-ganhe-narrado.mp4` (Reel, TikTok e YouTube Short)
 
 **Reel Instagram + Facebook (18h)**
 
@@ -795,7 +797,7 @@ Ajudou o amigo, ajudou o caixa.
 
 Peça uma demonstração: https://erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
 
-#gestoreasy #motopecas #lojademotopecas
+#Shorts #gestoreasy #motopecas
 
 **TikTok (10h)** · título: Indique e ganhe no Gestor Easy
 
