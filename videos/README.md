@@ -126,6 +126,7 @@ Vídeos curtos (15 a 60 s, vertical) feitos junto com as artes de cada campanha.
 | [2026-11-telegram-lancamento](90-shorts-de-campanha/2026-11-telegram-lancamento/) | Lançamento do Telegram (16, 23 e 30/11) | 4 |
 | [2026-11-dores-do-lojista](90-shorts-de-campanha/2026-11-dores-do-lojista/) | "As dores do lojista" (10 a 29/11) | 16 |
 | [2026-12-a-peca-que-faltava](90-shorts-de-campanha/2026-12-a-peca-que-faltava/) | "A peça que faltava" (dezembro) | 22 |
+| [2027-01-troca-de-marcha](90-shorts-de-campanha/2027-01-troca-de-marcha/) | "Troca de marcha" (janeiro/2027: reforma, migração, novos clientes) | 12 |
 
 ## Ficou de fora
 
