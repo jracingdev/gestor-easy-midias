@@ -8,11 +8,11 @@ Quem ainda não compra de você, mas podia comprar? 🎯
 
 No Gestor Easy:
 
-✅ Lista de empresas da base pública de CNPJ
+✅ Lista de empresas para prospectar
 ✅ Filtro por estado, cidade, bairro e atividade
 ✅ Aviso de telefone repetido, que pode ser do contador
 ✅ WhatsApp e funil de leads em um clique
-✅ Cadastro de cliente completado pela Receita
+✅ Cadastro de cliente completado pelo CNPJ
 ✅ Busca de empresas por perto
 
 👉 erp.gestoreasy.com.br · WhatsApp (21) 98233-6975
@@ -21,7 +21,7 @@ No Gestor Easy:
 
 **YouTube (título)**: Prospects: da lista ao cliente | Gestor Easy
 
-**Descrição (YouTube e ajuda do ERP)**: Quem ainda não compra de você, mas podia comprar? 🎯 Lista de empresas da base pública de CNPJ; Filtro por estado, cidade, bairro e atividade; Aviso de telefone repetido, que pode ser do contador; WhatsApp e funil de leads em um clique; Cadastro de cliente completado pela Receita; Busca de empresas por perto.
+**Descrição (YouTube e ajuda do ERP)**: Quem ainda não compra de você, mas podia comprar? 🎯 Lista de empresas para prospectar; Filtro por estado, cidade, bairro e atividade; Aviso de telefone repetido, que pode ser do contador; WhatsApp e funil de leads em um clique; Cadastro de cliente completado pelo CNPJ; Busca de empresas por perto.
 
 **Texto corrido**
 
