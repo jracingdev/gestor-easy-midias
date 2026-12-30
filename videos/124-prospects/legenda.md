@@ -27,7 +27,7 @@ No Gestor Easy:
 
 Quem ainda não compra de você, mas podia comprar? No Gestor Easy, você sai da lista de empresas e chega ao cliente cadastrado, sem digitar tudo de novo.
 
-A lista reúne empresas da base pública de CNPJ que ainda não são suas clientes: com segmento, cidade, responsável e contato.
+A lista reúne empresas que ainda não são suas clientes, com segmento, cidade, responsável e contato.
 
 Filtre do seu jeito: estado, cidade, bairro, quem tem moto como atividade principal, quem tem celular próprio.
 
@@ -39,7 +39,7 @@ E ela entra no funil de leads, para ninguém esquecer o retorno.
 
 Anote o andamento: contatado, interessado, descartado. E quem pediu para não ser chamado fica como não contatar.
 
-Fechou? Escolha cadastrar como cliente. O sistema consulta a Receita, completa o cadastro e tira a empresa da lista.
+Fechou? Escolha cadastrar como cliente. O sistema completa o cadastro pelo CNPJ e tira a empresa da lista.
 
 Pronto: a ficha já nasce com razão social, endereço e contato. Falta só conferir a inscrição estadual.
 
